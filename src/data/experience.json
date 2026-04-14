@@ -1,0 +1,24 @@
+{
+  "experiences": [
+    {
+      "id": 1,
+      "title": "Full-Stack Developer",
+      "company": "Botivate Services LLP",
+      "location": "Raipur, (C.G)",
+      "startDate": "July 2025",
+      "endDate": "Present",
+      "description": "Developed and maintained multiple enterprise-grade web applications including a Checklist/Delegation system, Store Management System, HR Management System, Gate Pass module, Document Subscription portal, Complaint Tracker, MIS dashboard, and company frontend. Built responsive UIs using React.js, TypeScript, Next.js, and Tailwind CSS; integrated Supabase for real-time database operations and authentication. Automated data workflows using Google App Script and Google Sheets APIs.",
+      "technologies": ["React.js", "TypeScript", "Next.js", "Tailwind CSS", "Supabase", "Node.js", "MongoDB"]
+    },
+    {
+      "id": 2,
+      "title": "Intern - Full-Stack Development",
+      "company": "Yashvitech Pvt. Ltd.",
+      "location": "Raipur, (C.G.)",
+      "startDate": "Jan 2025",
+      "endDate": "June 2025",
+      "description": "Designed and developed responsive landing pages, improving user experience and visual engagement. Applied modern HTML/CSS/JavaScript techniques to build functional, cross-browser-compatible interfaces. Collaborated with senior developers to implement UI components aligned with client requirements.",
+      "technologies": ["HTML", "CSS", "JavaScript"]
+    }
+  ]
+}

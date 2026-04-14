@@ -1,0 +1,56 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Marksheet Generator",
+      "description": "Built a full-stack automated result generation system. React frontend communicates with a Django REST API to create, populate, and download marksheets dynamically - reducing manual effort significantly.",
+      "tech": ["React.js", "Django", "Python", "CSS", "JavaScript"],
+      "highlights": [
+        "Automated result generation",
+        "Dynamic marksheet download",
+        "Django REST API"
+      ],
+      "github": "github.com/poojarao09",
+      "live": null
+    },
+    {
+      "id": 2,
+      "title": "Healthcare Portal",
+      "description": "Developed a multi-role healthcare platform with separate dashboards for patients, doctors, and admins. Implemented role-based access control and appointment management features.",
+      "tech": ["React.js", "Django", "Python", "CSS", "JavaScript"],
+      "highlights": [
+        "Multi-role platform",
+        "Role-based access control",
+        "Appointment management"
+      ],
+      "github": "github.com/poojarao09",
+      "live": null
+    },
+    {
+      "id": 3,
+      "title": "Jewellery Collection Website",
+      "description": "Designed a visually appealing, responsive showcase website for a jewellery brand, focusing on product presentation, interactive gallery, and mobile-first layout.",
+      "tech": ["HTML", "CSS"],
+      "highlights": [
+        "Responsive showcase",
+        "Interactive gallery",
+        "Mobile-first layout"
+      ],
+      "github": "github.com/poojarao09",
+      "live": null
+    },
+    {
+      "id": 4,
+      "title": "Guarder Website (Portfolio App)",
+      "description": "Created a clean portfolio application with smooth navigation, polished design, and interactive project showcases to highlight personal and professional work.",
+      "tech": ["HTML", "CSS"],
+      "highlights": [
+        "Smooth navigation",
+        "Polished design",
+        "Interactive project showcases"
+      ],
+      "github": "github.com/poojarao09",
+      "live": null
+    }
+  ]
+}

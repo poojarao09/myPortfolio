@@ -1,0 +1,21 @@
+{
+  "name": "Pooja Rao",
+  "title": "Full-Stack Developer",
+  "tagline": "Building scalable web applications across diverse domains",
+  "heroHeadline": "Crafting Scalable Solutions",
+  "heroSubline": "Full-Stack Developer passionate about scalable web apps, clean code, and cloud deployment",
+  "about": "I'm a results-driven Full-Stack Developer with hands-on experience building scalable web applications across diverse domains including HR, healthcare, inventory, and enterprise portals. Proficient in React.js, Next.js, Django, Node.js, and modern cloud deployment workflows. Adept at translating business requirements into clean, maintainable code and delivering production-ready solutions in fast-paced environments.",
+  "interests": [
+    "Full-Stack Development",
+    "Cloud Deployment",
+    "Enterprise Portals",
+    "Real-time Databases",
+    "Responsive UI Design"
+  ],
+  "contact": {
+    "email": "poojarao493335@gmail.com",
+    "github": "github.com/poojarao09",
+    "linkedin": "linkedin.com/in/pooja-rao-38422435a",
+    "twitter": "x.com/poojarao"
+  }
+}

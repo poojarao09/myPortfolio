@@ -1,0 +1,28 @@
+{
+  "frontend": [
+    { "name": "React.js (TypeScript)" },
+    { "name": "Next.js" },
+    { "name": "HTML5" },
+    { "name": "CSS3" },
+    { "name": "Tailwind CSS" },
+    { "name": "JavaScript (ES6+)" }
+  ],
+  "backend": [
+    { "name": "Django" },
+    { "name": "Python" },
+    { "name": "Node.js" }
+  ],
+  "tools": [
+    { "name": "Git" },
+    { "name": "Vercel" },
+    { "name": "Postman" },
+    { "name": "Google App Script" },
+    { "name": "Google Sheets API" }
+  ],
+  "concepts": [
+    { "name": "Responsive Design" },
+    { "name": "Agile Sprints" },
+    { "name": "RESTful APIs" },
+    { "name": "NoSQL Data Modeling" }
+  ]
+}
